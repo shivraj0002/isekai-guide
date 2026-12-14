@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase 19: Law and crime</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">All phases</a><a href="milestone-f.html">Milestone F</a><a href="phase-18.html">Previous</a><a href="phase-20.html">Next</a></nav><h1>Phase 19: Law and crime</h1><p><b>Goal:</b> Consequences that depend on who knows.</p><p><b>You will see:</b> An unseen theft going unpunished and a witnessed one bringing guards.</p><p><b>Done when:</b> The same crime ends differently with different witnesses and evidence.</p><section class="card"><h2>Turn 1: Design</h2><button data-copy>Copy prompt</button><pre>We are starting Phase 19: Law and crime of Isekai World.
+Goal: Consequences that depend on who knows.
+
+Read docs/ROADMAP.md and the current code. Then write docs/design/phase-19.md covering data model, systems, protocol changes, UI, tests and risks for these tasks:
+1. Define laws per settlement.
+2. Add theft, assault, fraud and murder.
+3. Add witnesses and line of sight.
+4. Add evidence that can be found or destroyed.
+5. Add guards and patrols.
+6. Add investigations.
+7. Add trials and punishments.
+8. Add reputation, bribery and criminal gangs.
+9. Add stealth and a wanted screen.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Do not write feature code yet. List any decision you need from me, then wait. If dependencies are not installed, run pnpm install. If there is no git repository, ask me before creating one.</pre></section><section class="card"><h2>Turn 2: Task 19.1 Define laws per settlement.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 19: Law and crime.
+Task 19.1: Define laws per settlement.
+
+Specifics: Law tables that differ by place.
+
+Read docs/design/phase-19.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 3: Task 19.2 Add theft, assault, fraud and murder.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 19: Law and crime.
+Task 19.2: Add theft, assault, fraud and murder.
+
+Specifics: Each crime is a normal action with legal consequences.
+
+Read docs/design/phase-19.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 4: Task 19.3 Add witnesses and line of sight.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 19: Law and crime.
+Task 19.3: Add witnesses and line of sight.
+
+Specifics: Vision cones, darkness and walls.
+
+Read docs/design/phase-19.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 5: Task 19.4 Add evidence that can be found or destroyed.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 19: Law and crime.
+Task 19.4: Add evidence that can be found or destroyed.
+
+Specifics: Traces tied to events that decay.
+
+Read docs/design/phase-19.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 6: Task 19.5 Add guards and patrols.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 19: Law and crime.
+Task 19.5: Add guards and patrols.
+
+Specifics: Patrol routes and response to alarms.
+
+Read docs/design/phase-19.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 7: Task 19.6 Add investigations.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 19: Law and crime.
+Task 19.6: Add investigations.
+
+Specifics: Investigators reason only from witnesses and evidence; wrong accusations possible.
+
+Read docs/design/phase-19.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 8: Task 19.7 Add trials and punishments.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 19: Law and crime.
+Task 19.7: Add trials and punishments.
+
+Specifics: Verdict from evidence and reputation, then fine, prison, exile or death.
+
+Read docs/design/phase-19.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 9: Task 19.8 Add reputation, bribery and criminal gangs.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 19: Law and crime.
+Task 19.8: Add reputation, bribery and criminal gangs.
+
+Specifics: Per-person, per-settlement and per-faction reputation; gangs recruit the desperate.
+
+Read docs/design/phase-19.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 10: Task 19.9 Add stealth and a wanted screen.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 19: Law and crime.
+Task 19.9: Add stealth and a wanted screen.
+
+Specifics: Stealth movement and a screen showing what authorities believe.
+
+Read docs/design/phase-19.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 11: Verify phase</h2><button data-copy>Copy prompt</button><pre>Verify Phase 19: Law and crime of Isekai World. Do not add features.
+
+Expected visible result: An unseen theft going unpunished and a witnessed one bringing guards.
+Done when: The same crime ends differently with different witnesses and evidence.
+
+Check every task in the phase against the design. Write or run a test for the done-when condition, run typecheck, lint, tests, replay check and the tick-time benchmark if they exist. Report each item as pass or fail with evidence. Fix failures one at a time after telling me the cause.</pre></section><nav><a href="index.html">All phases</a><a href="milestone-f.html">Milestone F</a><a href="phase-18.html">Previous</a><a href="phase-20.html">Next</a></nav>
+</main>
+<script src="copy.js"></script>
+</body>
+</html>

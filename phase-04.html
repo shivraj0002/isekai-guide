@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase 4: Saving and replay</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">All phases</a><a href="milestone-a.html">Milestone A</a><a href="phase-03.html">Previous</a><a href="phase-05.html">Next</a></nav><h1>Phase 4: Saving and replay</h1><p><b>Goal:</b> Make the world persistent and reproducible.</p><p><b>You will see:</b> Close the game, reopen it, and replay earlier moments on a timeline.</p><p><b>Done when:</b> Saved, loaded and replayed worlds all produce matching hashes.</p><section class="card"><h2>Turn 1: Design</h2><button data-copy>Copy prompt</button><pre>We are starting Phase 4: Saving and replay of Isekai World.
+Goal: Make the world persistent and reproducible.
+
+Read docs/ROADMAP.md and the current code. Then write docs/design/phase-04.md covering data model, systems, protocol changes, UI, tests and risks for these tasks:
+1. Record every input and event in an event log.
+2. Compute a world-state hash at fixed intervals.
+3. Save snapshots in SQLite.
+4. Load a snapshot and continue.
+5. Version the save format.
+6. Build the replay runner.
+7. Report the first tick where two runs differ.
+8. Add a menu to create, load and delete worlds.
+9. Run tests and replay checks in continuous integration.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Do not write feature code yet. List any decision you need from me, then wait. If dependencies are not installed, run pnpm install. If there is no git repository, ask me before creating one.</pre></section><section class="card"><h2>Turn 2: Task 4.1 Record every input and event in an event log.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 4: Saving and replay.
+Task 4.1: Record every input and event in an event log.
+
+Specifics: Append-only log with tick, type and payload; inputs are recorded with the tick they applied on.
+
+Read docs/design/phase-04.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 3: Task 4.2 Compute a world-state hash at fixed intervals.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 4: Saving and replay.
+Task 4.2: Compute a world-state hash at fixed intervals.
+
+Specifics: Canonical ordering of all state; same state must hash the same on server and browser.
+
+Read docs/design/phase-04.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 4: Task 4.3 Save snapshots in SQLite.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 4: Saving and replay.
+Task 4.3: Save snapshots in SQLite.
+
+Specifics: better-sqlite3 in packages/persist; write snapshots in one transaction without blocking ticks noticeably.
+
+Read docs/design/phase-04.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 5: Task 4.4 Load a snapshot and continue.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 4: Saving and replay.
+Task 4.4: Load a snapshot and continue.
+
+Specifics: Loaded world must hash identically and continue identically to an unsaved run.
+
+Read docs/design/phase-04.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 6: Task 4.5 Version the save format.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 4: Saving and replay.
+Task 4.5: Version the save format.
+
+Specifics: Store a version number and fail clearly on unknown versions.
+
+Read docs/design/phase-04.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 7: Task 4.6 Build the replay runner.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 4: Saving and replay.
+Task 4.6: Build the replay runner.
+
+Specifics: Command line tool: snapshot plus inputs to final hash and event log.
+
+Read docs/design/phase-04.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 8: Task 4.7 Report the first tick where two runs differ.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 4: Saving and replay.
+Task 4.7: Report the first tick where two runs differ.
+
+Specifics: Compare hashes at intervals, then narrow to the first differing tick and system.
+
+Read docs/design/phase-04.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 9: Task 4.8 Add a menu to create, load and delete worlds.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 4: Saving and replay.
+Task 4.8: Add a menu to create, load and delete worlds.
+
+Specifics: Server endpoints plus React menu; confirm before deleting a world.
+
+Read docs/design/phase-04.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 10: Task 4.9 Run tests and replay checks in continuous integration.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 4: Saving and replay.
+Task 4.9: Run tests and replay checks in continuous integration.
+
+Specifics: GitHub Actions workflow running install, typecheck, lint, test and a golden replay.
+
+Read docs/design/phase-04.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 11: Verify phase</h2><button data-copy>Copy prompt</button><pre>Verify Phase 4: Saving and replay of Isekai World. Do not add features.
+
+Expected visible result: Close the game, reopen it, and replay earlier moments on a timeline.
+Done when: Saved, loaded and replayed worlds all produce matching hashes.
+
+Check every task in the phase against the design. Write or run a test for the done-when condition, run typecheck, lint, tests, replay check and the tick-time benchmark if they exist. Report each item as pass or fail with evidence. Fix failures one at a time after telling me the cause.</pre></section><nav><a href="index.html">All phases</a><a href="milestone-a.html">Milestone A</a><a href="phase-03.html">Previous</a><a href="phase-05.html">Next</a></nav>
+</main>
+<script src="copy.js"></script>
+</body>
+</html>

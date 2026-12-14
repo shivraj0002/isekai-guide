@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase 25: Full region</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">All phases</a><a href="milestone-h.html">Milestone H</a><a href="phase-24.html">Previous</a><a href="phase-26.html">Next</a></nav><h1>Phase 25: Full region</h1><p><b>Goal:</b> Reach the prototype targets.</p><p><b>You will see:</b> A whole region of towns and kingdoms running smoothly.</p><p><b>Done when:</b> Ticks stay under 50 ms at 20 per second and hashes match.</p><section class="card"><h2>Turn 1: Design</h2><button data-copy>Copy prompt</button><pre>We are starting Phase 25: Full region of Isekai World.
+Goal: Reach the prototype targets.
+
+Read docs/ROADMAP.md and the current code. Then write docs/design/phase-25.md covering data model, systems, protocol changes, UI, tests and risks for these tasks:
+1. Stream terrain for 100 x 100 km.
+2. Store the world in regions.
+3. Use hierarchical pathfinding.
+4. Remove per-tick memory allocation.
+5. Profile every system.
+6. Move proven hot spots to WebAssembly.
+7. Load 5,000 persistent NPCs.
+8. Run 200 active entities.
+9. Add stress tests and a performance dashboard.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Do not write feature code yet. List any decision you need from me, then wait. If dependencies are not installed, run pnpm install. If there is no git repository, ask me before creating one.</pre></section><section class="card"><h2>Turn 2: Task 25.1 Stream terrain for 100 x 100 km.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 25: Full region.
+Task 25.1: Stream terrain for 100 x 100 km.
+
+Specifics: Generate chunks on demand from seed plus saved edits.
+
+Read docs/design/phase-25.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 3: Task 25.2 Store the world in regions.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 25: Full region.
+Task 25.2: Store the world in regions.
+
+Specifics: Region files or tables with lazy loading.
+
+Read docs/design/phase-25.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 4: Task 25.3 Use hierarchical pathfinding.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 25: Full region.
+Task 25.3: Use hierarchical pathfinding.
+
+Specifics: Region graph above tile paths with cached routes.
+
+Read docs/design/phase-25.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 5: Task 25.4 Remove per-tick memory allocation.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 25: Full region.
+Task 25.4: Remove per-tick memory allocation.
+
+Specifics: Pool objects and use typed arrays; measure GC pauses.
+
+Read docs/design/phase-25.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 6: Task 25.5 Profile every system.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 25: Full region.
+Task 25.5: Profile every system.
+
+Specifics: Per-system timing report with budget for each.
+
+Read docs/design/phase-25.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 7: Task 25.6 Move proven hot spots to WebAssembly.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 25: Full region.
+Task 25.6: Move proven hot spots to WebAssembly.
+
+Specifics: Only move code proven slow; results must match the TypeScript version bit for bit.
+
+Read docs/design/phase-25.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 8: Task 25.7 Load 5,000 persistent NPCs.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 25: Full region.
+Task 25.7: Load 5,000 persistent NPCs.
+
+Specifics: Load test with identity, goal and relationship checks.
+
+Read docs/design/phase-25.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 9: Task 25.8 Run 200 active entities.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 25: Full region.
+Task 25.8: Run 200 active entities.
+
+Specifics: Benchmark on a named baseline machine; report p99 tick time.
+
+Read docs/design/phase-25.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 10: Task 25.9 Add stress tests and a performance dashboard.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 25: Full region.
+Task 25.9: Add stress tests and a performance dashboard.
+
+Specifics: Automated scenarios plus charts of tick time and memory.
+
+Read docs/design/phase-25.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 11: Verify phase</h2><button data-copy>Copy prompt</button><pre>Verify Phase 25: Full region of Isekai World. Do not add features.
+
+Expected visible result: A whole region of towns and kingdoms running smoothly.
+Done when: Ticks stay under 50 ms at 20 per second and hashes match.
+
+Check every task in the phase against the design. Write or run a test for the done-when condition, run typecheck, lint, tests, replay check and the tick-time benchmark if they exist. Report each item as pass or fail with evidence. Fix failures one at a time after telling me the cause.</pre></section><nav><a href="index.html">All phases</a><a href="milestone-h.html">Milestone H</a><a href="phase-24.html">Previous</a><a href="phase-26.html">Next</a></nav>
+</main>
+<script src="copy.js"></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase 6: Living nature</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">All phases</a><a href="milestone-b.html">Milestone B</a><a href="phase-05.html">Previous</a><a href="phase-07.html">Next</a></nav><h1>Phase 6: Living nature</h1><p><b>Goal:</b> Make the land change over time.</p><p><b>You will see:</b> Snow in winter, regrowing forests, storms and two moons.</p><p><b>Done when:</b> Vegetation stays stable over 20 game years.</p><section class="card"><h2>Turn 1: Design</h2><button data-copy>Copy prompt</button><pre>We are starting Phase 6: Living nature of Isekai World.
+Goal: Make the land change over time.
+
+Read docs/ROADMAP.md and the current code. Then write docs/design/phase-06.md covering data model, systems, protocol changes, UI, tests and risks for these tasks:
+1. Add trees and plants.
+2. Add growth and spread.
+3. Add harvesting and regrowth.
+4. Add soil fertility.
+5. Add seasons that change the map.
+6. Add weather by region.
+7. Add the day and night cycle.
+8. Add two moons with phases.
+9. Add fire that spreads and burns out.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Do not write feature code yet. List any decision you need from me, then wait. If dependencies are not installed, run pnpm install. If there is no git repository, ask me before creating one.</pre></section><section class="card"><h2>Turn 2: Task 6.1 Add trees and plants.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 6: Living nature.
+Task 6.1: Add trees and plants.
+
+Specifics: Species as data; place by biome.
+
+Read docs/design/phase-06.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 3: Task 6.2 Add growth and spread.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 6: Living nature.
+Task 6.2: Add growth and spread.
+
+Specifics: Grow on scheduled updates, not every plant every tick.
+
+Read docs/design/phase-06.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 4: Task 6.3 Add harvesting and regrowth.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 6: Living nature.
+Task 6.3: Add harvesting and regrowth.
+
+Specifics: Harvest yields items later used by the economy; stumps regrow.
+
+Read docs/design/phase-06.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 5: Task 6.4 Add soil fertility.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 6: Living nature.
+Task 6.4: Add soil fertility.
+
+Specifics: Fertility drops with farming and recovers when left.
+
+Read docs/design/phase-06.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 6: Task 6.5 Add seasons that change the map.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 6: Living nature.
+Task 6.5: Add seasons that change the map.
+
+Specifics: Season changes tile appearance and growth rates.
+
+Read docs/design/phase-06.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 7: Task 6.6 Add weather by region.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 6: Living nature.
+Task 6.6: Add weather by region.
+
+Specifics: Regional weather state from its own random stream.
+
+Read docs/design/phase-06.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 8: Task 6.7 Add the day and night cycle.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 6: Living nature.
+Task 6.7: Add the day and night cycle.
+
+Specifics: Lighting overlay driven by game time.
+
+Read docs/design/phase-06.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 9: Task 6.8 Add two moons with phases.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 6: Living nature.
+Task 6.8: Add two moons with phases.
+
+Specifics: Two moons with different periods; phase derived from the date.
+
+Read docs/design/phase-06.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 10: Task 6.9 Add fire that spreads and burns out.</h2><button data-copy>Copy prompt</button><pre>Isekai World, Phase 6: Living nature.
+Task 6.9: Add fire that spreads and burns out.
+
+Specifics: Fire spreads by dryness and wind, is stopped by water, and always ends.
+
+Read docs/design/phase-06.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 11: Verify phase</h2><button data-copy>Copy prompt</button><pre>Verify Phase 6: Living nature of Isekai World. Do not add features.
+
+Expected visible result: Snow in winter, regrowing forests, storms and two moons.
+Done when: Vegetation stays stable over 20 game years.
+
+Check every task in the phase against the design. Write or run a test for the done-when condition, run typecheck, lint, tests, replay check and the tick-time benchmark if they exist. Report each item as pass or fail with evidence. Fix failures one at a time after telling me the cause.</pre></section><nav><a href="index.html">All phases</a><a href="milestone-b.html">Milestone B</a><a href="phase-05.html">Previous</a><a href="phase-07.html">Next</a></nav>
+</main>
+<script src="copy.js"></script>
+</body>
+</html>
